@@ -24,3 +24,5 @@ RequiredComponents=i3;gnome-flashback-services;
 ```
 
 I've been having this issue where `nautilus` launches once you're logged in. I just do `killall nautilus` for now.
+
+Launch any needed `gnome` settings tool from the command line with `gnome-...`
