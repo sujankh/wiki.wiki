@@ -23,6 +23,6 @@ Name=GNOME + i3
 RequiredComponents=i3;gnome-flashback-services;
 ```
 
-I've been having this issue where `nautilus` launches once you're logged in. I just do `killall nautilus` for now.
+I've been having this issue where `nautilus` launches once you're logged in: Use `gsettings set org.gnome.desktop.background show-desktop-icons false`
 
 Launch any needed `gnome` settings tool from the command line with `gnome-...`
